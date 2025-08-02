@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
-import { Heart, ArrowDown } from "lucide-react";
+import { Heart, ArrowDown, Sparkles, Star } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Hero = () => {
   return (
@@ -7,65 +8,87 @@ const Hero = () => {
       className="min-h-screen flex items-center justify-center relative overflow-hidden section-padding"
       data-scroll-section
     >
+      {/* Floating elements */}
+      <div className="absolute inset-0 overflow-hidden pointer-events-none">
+        <Sparkles className="absolute top-20 left-20 w-8 h-8 text-lime-yellow floating" />
+        <Star className="absolute top-40 right-32 w-6 h-6 text-magenta-pink floating" style={{animationDelay: '1s'}} />
+        <Heart className="absolute bottom-32 left-32 w-10 h-10 text-coral-red floating" style={{animationDelay: '2s'}} />
+        <Sparkles className="absolute bottom-20 right-20 w-12 h-12 text-electric-blue floating" style={{animationDelay: '0.5s'}} />
+      </div>
+      
       <div className="container-custom text-center relative z-10">
         <div 
-          className="mb-8"
+          className="mb-12"
           data-scroll
           data-scroll-speed="2"
           data-scroll-call="hero-icon"
         >
-          <Heart className="w-24 h-24 mx-auto text-action animate-pulse" />
+          <div className="relative">
+            <Heart className="w-32 h-32 mx-auto text-gradient-rainbow pulse-bright" />
+            <div className="absolute inset-0 w-32 h-32 mx-auto animate-ping">
+              <Heart className="w-32 h-32 text-magenta-pink opacity-20" />
+            </div>
+          </div>
         </div>
         
         <h1 
-          className="hero-text mb-6"
+          className="hero-text mb-8"
           data-scroll
           data-scroll-speed="1"
           data-scroll-call="hero-title"
         >
-          Changing Lives
+          Spark
           <br />
-          <span className="text-gradient-hope">Together</span>
+          <span className="text-gradient-sunset">Hope</span>
+          <br />
+          <span className="text-gradient-ocean">Together</span>
         </h1>
         
         <p 
-          className="text-xl md:text-2xl text-muted-foreground max-w-3xl mx-auto mb-12 leading-relaxed"
+          className="text-2xl md:text-3xl text-muted-foreground max-w-4xl mx-auto mb-16 leading-relaxed font-medium"
           data-scroll
           data-scroll-speed="0.5"
           data-scroll-call="hero-subtitle"
         >
-          Join our mission to create lasting change in communities worldwide. 
-          Every donation, every volunteer hour, every act of kindness matters.
+          Transform lives with the power of community. Every smile we create, 
+          every dream we nurture, every hope we ignite - 
+          <span className="text-gradient-rainbow font-bold"> creates magic!</span>
         </p>
         
         <div 
-          className="flex flex-col sm:flex-row gap-6 justify-center items-center"
+          className="flex flex-col sm:flex-row gap-8 justify-center items-center"
           data-scroll
           data-scroll-speed="0.3"
           data-scroll-call="hero-cta"
         >
-          <Button className="btn-primary">
-            Donate Now
-          </Button>
-          <Button variant="outline" className="border-hope text-hope hover:bg-hope hover:text-background">
-            Learn Our Story
-          </Button>
+          <Link to="/payment">
+            <Button className="btn-rainbow text-xl px-12 py-6">
+              ✨ Start Making Magic
+            </Button>
+          </Link>
+          <Link to="/feedback">
+            <Button className="btn-sunset text-xl px-12 py-6">
+              💫 Share Your Story
+            </Button>
+          </Link>
         </div>
       </div>
       
       <div 
-        className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce"
+        className="absolute bottom-8 left-1/2 transform -translate-x-1/2"
         data-scroll
         data-scroll-speed="1"
       >
-        <ArrowDown className="w-6 h-6 text-muted-foreground" />
+        <div className="animate-bounce">
+          <ArrowDown className="w-8 h-8 text-gradient-rainbow" />
+        </div>
       </div>
       
       {/* Background gradient overlay */}
       <div 
-        className="absolute inset-0 opacity-10"
+        className="absolute inset-0 opacity-5"
         style={{
-          background: 'var(--gradient-hero)',
+          background: 'var(--gradient-rainbow)',
         }}
         data-scroll
         data-scroll-speed="-2"

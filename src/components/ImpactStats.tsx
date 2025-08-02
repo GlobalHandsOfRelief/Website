@@ -56,10 +56,10 @@ const StatItem = ({ icon, value, suffix, label, delay = 0 }: StatItemProps) => {
       data-scroll-speed="1"
       data-scroll-call="stat-item"
     >
-      <div className="w-20 h-20 mx-auto mb-4 rounded-full bg-gradient-to-br from-hope to-trust flex items-center justify-center text-white shadow-lg group-hover:scale-110 transition-transform duration-300">
+    <div className="w-24 h-24 mx-auto mb-6 rounded-full bg-gradient-to-br from-electric-blue to-magenta-pink flex items-center justify-center text-white shadow-lg group-hover:scale-125 transition-all duration-500 pulse-bright">
         {icon}
       </div>
-      <div className="text-4xl md:text-5xl font-bold text-gradient-impact mb-2">
+      <div className="text-5xl md:text-6xl font-black text-gradient-rainbow mb-4">
         {displayValue.toLocaleString()}{suffix}
       </div>
       <p className="text-muted-foreground text-lg">{label}</p>
@@ -75,16 +75,16 @@ const ImpactStats = () => {
     >
       <div className="container-custom">
         <div 
-          className="text-center mb-16"
+          className="text-center mb-20"
           data-scroll
           data-scroll-speed="0.5"
           data-scroll-call="stats-header"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-6">
-            Our <span className="text-gradient-impact">Impact</span> in Numbers
+          <h2 className="text-5xl md:text-6xl font-black mb-8">
+            Our <span className="text-gradient-rainbow">Amazing</span> Impact
           </h2>
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-            See the tangible difference we're making together in communities around the world.
+          <p className="text-2xl text-muted-foreground max-w-3xl mx-auto font-medium">
+            ✨ Witness the incredible difference we're creating together across the globe! ✨
           </p>
         </div>
         

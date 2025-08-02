@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { useLocomotiveScroll } from '@/hooks/useLocomotiveScroll';
+import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import ImpactStats from '@/components/ImpactStats';
 import FeaturedCauses from '@/components/FeaturedCauses';
@@ -24,6 +25,7 @@ const Index = () => {
 
   return (
     <div ref={scrollRef} data-scroll-container className="min-h-screen">
+      <Header />
       <Hero />
       <ImpactStats />
       <FeaturedCauses />

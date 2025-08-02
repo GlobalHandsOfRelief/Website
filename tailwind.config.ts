@@ -52,11 +52,13 @@ export default {
 					DEFAULT: 'hsl(var(--card))',
 					foreground: 'hsl(var(--card-foreground))'
 				},
-				// Charity-specific semantic colors
-				hope: 'hsl(var(--hope))',
-				trust: 'hsl(var(--trust))',
-				action: 'hsl(var(--action))',
-				impact: 'hsl(var(--impact))',
+				// Bright charity-specific semantic colors
+				'electric-blue': 'hsl(var(--electric-blue))',
+				'vibrant-green': 'hsl(var(--vibrant-green))',
+				'sunset-orange': 'hsl(var(--sunset-orange))',
+				'magenta-pink': 'hsl(var(--magenta-pink))',
+				'lime-yellow': 'hsl(var(--lime-yellow))',
+				'coral-red': 'hsl(var(--coral-red))',
 				sidebar: {
 					DEFAULT: 'hsl(var(--sidebar-background))',
 					foreground: 'hsl(var(--sidebar-foreground))',

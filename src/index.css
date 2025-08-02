@@ -2,58 +2,63 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Charity Website Design System - Warm, trustworthy, impactful colors
-All colors MUST be HSL.
+/* Bright & Vibrant Charity Website Design System
+All colors MUST be HSL - Energetic and inspiring palette
 */
 
 @layer base {
   :root {
-    --background: 0 0% 98%;
-    --foreground: 220 15% 15%;
+    --background: 0 0% 99%;
+    --foreground: 240 12% 15%;
 
     --card: 0 0% 100%;
-    --card-foreground: 220 15% 15%;
+    --card-foreground: 240 12% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 220 15% 15%;
+    --popover-foreground: 240 12% 15%;
 
-    --primary: 214 95% 45%;
+    --primary: 280 100% 65%;
     --primary-foreground: 0 0% 98%;
 
-    --secondary: 156 73% 55%;
-    --secondary-foreground: 220 15% 15%;
+    --secondary: 45 100% 60%;
+    --secondary-foreground: 240 12% 15%;
 
-    --muted: 210 20% 96%;
-    --muted-foreground: 220 15% 45%;
+    --muted: 210 40% 97%;
+    --muted-foreground: 240 8% 50%;
 
-    --accent: 32 95% 60%;
+    --accent: 340 100% 65%;
     --accent-foreground: 0 0% 98%;
 
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 214 20% 90%;
-    --input: 214 20% 90%;
-    --ring: 214 95% 45%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 280 100% 65%;
 
-    /* Charity-specific design tokens */
-    --hope: 156 73% 55%;
-    --trust: 214 95% 45%;
-    --action: 32 95% 60%;
-    --impact: 276 65% 60%;
+    /* Bright charity-specific design tokens */
+    --electric-blue: 200 100% 60%;
+    --vibrant-green: 120 85% 55%;
+    --sunset-orange: 25 100% 65%;
+    --magenta-pink: 320 100% 65%;
+    --lime-yellow: 65 100% 65%;
+    --coral-red: 10 100% 65%;
     
-    /* Gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(var(--trust)), hsl(var(--hope)));
-    --gradient-warm: linear-gradient(135deg, hsl(var(--action)), hsl(32 85% 70%));
-    --gradient-impact: linear-gradient(135deg, hsl(var(--impact)), hsl(276 55% 70%));
+    /* Vibrant gradients */
+    --gradient-rainbow: linear-gradient(135deg, hsl(var(--electric-blue)), hsl(var(--vibrant-green)), hsl(var(--sunset-orange)));
+    --gradient-sunset: linear-gradient(135deg, hsl(var(--magenta-pink)), hsl(var(--sunset-orange)));
+    --gradient-ocean: linear-gradient(135deg, hsl(var(--electric-blue)), hsl(var(--primary)));
+    --gradient-forest: linear-gradient(135deg, hsl(var(--vibrant-green)), hsl(var(--lime-yellow)));
+    --gradient-warm: linear-gradient(135deg, hsl(var(--coral-red)), hsl(var(--sunset-orange)));
     
-    /* Shadows */
-    --shadow-soft: 0 4px 20px hsl(var(--trust) / 0.1);
-    --shadow-impact: 0 8px 30px hsl(var(--hope) / 0.15);
-    --shadow-cta: 0 6px 25px hsl(var(--action) / 0.2);
+    /* Bright shadows */
+    --shadow-electric: 0 8px 32px hsl(var(--electric-blue) / 0.25);
+    --shadow-sunset: 0 8px 32px hsl(var(--sunset-orange) / 0.25);
+    --shadow-vibrant: 0 12px 40px hsl(var(--magenta-pink) / 0.3);
+    --shadow-glow: 0 0 50px hsl(var(--primary) / 0.4);
     
-    /* Transitions */
-    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    /* Smooth transitions */
+    --transition-bouncy: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
 
     --radius: 0.5rem;
 
@@ -75,49 +80,54 @@ All colors MUST be HSL.
   }
 
   .dark {
-    --background: 220 15% 8%;
+    --background: 240 12% 8%;
     --foreground: 0 0% 95%;
 
-    --card: 220 15% 10%;
+    --card: 240 12% 10%;
     --card-foreground: 0 0% 95%;
 
-    --popover: 220 15% 10%;
+    --popover: 240 12% 10%;
     --popover-foreground: 0 0% 95%;
 
-    --primary: 214 85% 55%;
-    --primary-foreground: 220 15% 8%;
+    --primary: 280 90% 70%;
+    --primary-foreground: 240 12% 8%;
 
-    --secondary: 156 60% 45%;
-    --secondary-foreground: 0 0% 95%;
+    --secondary: 45 90% 70%;
+    --secondary-foreground: 240 12% 8%;
 
-    --muted: 220 15% 15%;
-    --muted-foreground: 220 10% 65%;
+    --muted: 240 12% 15%;
+    --muted-foreground: 240 8% 65%;
 
-    --accent: 32 85% 55%;
-    --accent-foreground: 220 15% 8%;
+    --accent: 340 90% 70%;
+    --accent-foreground: 240 12% 8%;
 
-    --destructive: 0 75% 55%;
+    --destructive: 0 75% 65%;
     --destructive-foreground: 0 0% 95%;
 
-    --border: 220 15% 20%;
-    --input: 220 15% 20%;
-    --ring: 214 85% 55%;
+    --border: 240 12% 20%;
+    --input: 240 12% 20%;
+    --ring: 280 90% 70%;
 
-    /* Dark mode charity tokens */
-    --hope: 156 60% 45%;
-    --trust: 214 85% 55%;
-    --action: 32 85% 55%;
-    --impact: 276 55% 55%;
+    /* Dark mode bright tokens */
+    --electric-blue: 200 90% 70%;
+    --vibrant-green: 120 80% 65%;
+    --sunset-orange: 25 90% 70%;
+    --magenta-pink: 320 90% 70%;
+    --lime-yellow: 65 90% 70%;
+    --coral-red: 10 90% 70%;
     
-    /* Dark gradients */
-    --gradient-hero: linear-gradient(135deg, hsl(var(--trust)), hsl(var(--hope)));
-    --gradient-warm: linear-gradient(135deg, hsl(var(--action)), hsl(32 75% 60%));
-    --gradient-impact: linear-gradient(135deg, hsl(var(--impact)), hsl(276 45% 60%));
+    /* Dark vibrant gradients */
+    --gradient-rainbow: linear-gradient(135deg, hsl(var(--electric-blue)), hsl(var(--vibrant-green)), hsl(var(--sunset-orange)));
+    --gradient-sunset: linear-gradient(135deg, hsl(var(--magenta-pink)), hsl(var(--sunset-orange)));
+    --gradient-ocean: linear-gradient(135deg, hsl(var(--electric-blue)), hsl(var(--primary)));
+    --gradient-forest: linear-gradient(135deg, hsl(var(--vibrant-green)), hsl(var(--lime-yellow)));
+    --gradient-warm: linear-gradient(135deg, hsl(var(--coral-red)), hsl(var(--sunset-orange)));
     
-    /* Dark shadows */
-    --shadow-soft: 0 4px 20px hsl(0 0% 0% / 0.3);
-    --shadow-impact: 0 8px 30px hsl(var(--hope) / 0.2);
-    --shadow-cta: 0 6px 25px hsl(var(--action) / 0.25);
+    /* Dark bright shadows */
+    --shadow-electric: 0 8px 32px hsl(var(--electric-blue) / 0.3);
+    --shadow-sunset: 0 8px 32px hsl(var(--sunset-orange) / 0.3);
+    --shadow-vibrant: 0 12px 40px hsl(var(--magenta-pink) / 0.4);
+    --shadow-glow: 0 0 50px hsl(var(--primary) / 0.5);
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
     --sidebar-primary: 224.3 76.3% 48%;
@@ -218,15 +228,16 @@ All colors MUST be HSL.
 
 @layer components {
   .hero-text {
-    @apply text-6xl md:text-7xl lg:text-8xl font-bold leading-tight;
-    background: var(--gradient-hero);
+    @apply text-6xl md:text-7xl lg:text-9xl font-black leading-tight;
+    background: var(--gradient-rainbow);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+    animation: gradient-shift 3s ease-in-out infinite;
   }
   
   .section-padding {
-    @apply py-20 lg:py-32;
+    @apply py-16 lg:py-24;
   }
   
   .container-custom {
@@ -234,37 +245,85 @@ All colors MUST be HSL.
   }
   
   .card-hover {
-    @apply transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
-    box-shadow: var(--shadow-soft);
+    @apply transition-all duration-500 hover:shadow-2xl hover:-translate-y-2;
+    box-shadow: var(--shadow-electric);
+    border: 2px solid transparent;
+    background: linear-gradient(white, white) padding-box, var(--gradient-rainbow) border-box;
   }
   
   .card-hover:hover {
-    box-shadow: var(--shadow-impact);
+    box-shadow: var(--shadow-vibrant);
+    transform: translateY(-8px) scale(1.02);
   }
   
-  .btn-primary {
-    @apply px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300;
-    background: var(--gradient-warm);
-    box-shadow: var(--shadow-cta);
-    color: hsl(var(--accent-foreground));
+  .btn-rainbow {
+    @apply px-8 py-4 rounded-full font-bold text-lg relative overflow-hidden;
+    background: var(--gradient-rainbow);
+    color: white;
+    box-shadow: var(--shadow-vibrant);
+    transition: var(--transition-bouncy);
   }
   
-  .btn-primary:hover {
-    @apply scale-105;
-    box-shadow: 0 8px 35px hsl(var(--action) / 0.3);
+  .btn-rainbow:hover {
+    transform: scale(1.1) translateY(-2px);
+    box-shadow: var(--shadow-glow);
   }
   
-  .text-gradient-hope {
-    background: linear-gradient(135deg, hsl(var(--hope)), hsl(156 63% 65%));
+  .btn-sunset {
+    @apply px-8 py-4 rounded-full font-bold text-lg;
+    background: var(--gradient-sunset);
+    color: white;
+    box-shadow: var(--shadow-sunset);
+    transition: var(--transition-bouncy);
+  }
+  
+  .btn-sunset:hover {
+    transform: scale(1.05) translateY(-1px);
+    box-shadow: 0 12px 40px hsl(var(--magenta-pink) / 0.4);
+  }
+  
+  .text-gradient-rainbow {
+    background: var(--gradient-rainbow);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradient-shift 2s ease-in-out infinite;
+  }
+  
+  .text-gradient-sunset {
+    background: var(--gradient-sunset);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
   
-  .text-gradient-impact {
-    background: var(--gradient-impact);
+  .text-gradient-ocean {
+    background: var(--gradient-ocean);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+  }
+  
+  .floating {
+    animation: float 3s ease-in-out infinite;
+  }
+  
+  .pulse-bright {
+    animation: pulse-bright 2s ease-in-out infinite;
+  }
+  
+  @keyframes gradient-shift {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+  }
+  
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+  
+  @keyframes pulse-bright {
+    0%, 100% { transform: scale(1); box-shadow: var(--shadow-electric); }
+    50% { transform: scale(1.05); box-shadow: var(--shadow-glow); }
   }
 }
