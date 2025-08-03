@@ -2,10 +2,10 @@ import { useEffect } from 'react';
 import { useLocomotiveScroll } from '@/hooks/useLocomotiveScroll';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
-import ImpactStats from '@/components/ImpactStats';
-import FeaturedCauses from '@/components/FeaturedCauses';
-import DonationCTA from '@/components/DonationCTA';
-import Footer from '@/components/Footer';
+import OurProjects from '@/components/OurProjects';
+import MissionAmbition from '@/components/MissionAmbition';
+import LatestCauses from '@/components/LatestCauses';
+import SocialFooter from '@/components/SocialFooter';
 
 const Index = () => {
   const { scrollRef } = useLocomotiveScroll({
@@ -27,10 +27,10 @@ const Index = () => {
     <div ref={scrollRef} data-scroll-container className="min-h-screen">
       <Header />
       <Hero />
-      <ImpactStats />
-      <FeaturedCauses />
-      <DonationCTA />
-      <Footer />
+      <OurProjects />
+      <MissionAmbition />
+      <LatestCauses />
+      <SocialFooter />
     </div>
   );
 };

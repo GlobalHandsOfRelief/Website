@@ -2,60 +2,55 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Bright & Vibrant Charity Website Design System
-All colors MUST be HSL - Energetic and inspiring palette
+/* Clean Blue & White Charity Website Design System
+All colors MUST be HSL - Professional and trustworthy palette
 */
 
 @layer base {
   :root {
-    --background: 0 0% 99%;
-    --foreground: 240 12% 15%;
+    --background: 0 0% 100%;
+    --foreground: 210 100% 20%;
 
     --card: 0 0% 100%;
-    --card-foreground: 240 12% 15%;
+    --card-foreground: 210 100% 20%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 240 12% 15%;
+    --popover-foreground: 210 100% 20%;
 
-    --primary: 280 100% 65%;
-    --primary-foreground: 0 0% 98%;
+    --primary: 210 100% 50%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 45 100% 60%;
-    --secondary-foreground: 240 12% 15%;
+    --secondary: 210 30% 95%;
+    --secondary-foreground: 210 100% 20%;
 
-    --muted: 210 40% 97%;
-    --muted-foreground: 240 8% 50%;
+    --muted: 210 20% 98%;
+    --muted-foreground: 210 50% 40%;
 
-    --accent: 340 100% 65%;
-    --accent-foreground: 0 0% 98%;
+    --accent: 210 100% 60%;
+    --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84.2% 60.2%;
-    --destructive-foreground: 0 0% 98%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 220 13% 91%;
-    --input: 220 13% 91%;
-    --ring: 280 100% 65%;
+    --border: 210 30% 90%;
+    --input: 210 30% 95%;
+    --ring: 210 100% 50%;
 
-    /* Bright charity-specific design tokens */
-    --electric-blue: 200 100% 60%;
-    --vibrant-green: 120 85% 55%;
-    --sunset-orange: 25 100% 65%;
-    --magenta-pink: 320 100% 65%;
-    --lime-yellow: 65 100% 65%;
-    --coral-red: 10 100% 65%;
+    /* Blue charity-specific design tokens */
+    --blue-primary: 210 100% 50%;
+    --blue-light: 210 100% 95%;
+    --blue-dark: 210 100% 35%;
+    --blue-accent: 210 80% 60%;
     
-    /* Vibrant gradients */
-    --gradient-rainbow: linear-gradient(135deg, hsl(var(--electric-blue)), hsl(var(--vibrant-green)), hsl(var(--sunset-orange)));
-    --gradient-sunset: linear-gradient(135deg, hsl(var(--magenta-pink)), hsl(var(--sunset-orange)));
-    --gradient-ocean: linear-gradient(135deg, hsl(var(--electric-blue)), hsl(var(--primary)));
-    --gradient-forest: linear-gradient(135deg, hsl(var(--vibrant-green)), hsl(var(--lime-yellow)));
-    --gradient-warm: linear-gradient(135deg, hsl(var(--coral-red)), hsl(var(--sunset-orange)));
+    /* Clean gradients */
+    --gradient-blue: linear-gradient(135deg, hsl(var(--blue-primary)), hsl(var(--blue-accent)));
+    --gradient-light: linear-gradient(135deg, hsl(var(--blue-light)), hsl(0 0% 100%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0 0% 100%), hsl(var(--blue-light)));
     
-    /* Bright shadows */
-    --shadow-electric: 0 8px 32px hsl(var(--electric-blue) / 0.25);
-    --shadow-sunset: 0 8px 32px hsl(var(--sunset-orange) / 0.25);
-    --shadow-vibrant: 0 12px 40px hsl(var(--magenta-pink) / 0.3);
-    --shadow-glow: 0 0 50px hsl(var(--primary) / 0.4);
+    /* Clean shadows */
+    --shadow-blue: 0 8px 32px hsl(var(--blue-primary) / 0.15);
+    --shadow-light: 0 4px 16px hsl(var(--blue-primary) / 0.08);
+    --shadow-card: 0 2px 8px hsl(var(--blue-primary) / 0.1);
     
     /* Smooth transitions */
     --transition-bouncy: all 0.5s cubic-bezier(0.68, -0.55, 0.265, 1.55);
@@ -227,15 +222,6 @@ All colors MUST be HSL - Energetic and inspiring palette
 }
 
 @layer components {
-  .hero-text {
-    @apply text-6xl md:text-7xl lg:text-9xl font-black leading-tight;
-    background: var(--gradient-rainbow);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    animation: gradient-shift 3s ease-in-out infinite;
-  }
-  
   .section-padding {
     @apply py-16 lg:py-24;
   }
@@ -244,86 +230,15 @@ All colors MUST be HSL - Energetic and inspiring palette
     @apply max-w-7xl mx-auto px-6 lg:px-8;
   }
   
-  .card-hover {
-    @apply transition-all duration-500 hover:shadow-2xl hover:-translate-y-2;
-    box-shadow: var(--shadow-electric);
-    border: 2px solid transparent;
-    background: linear-gradient(white, white) padding-box, var(--gradient-rainbow) border-box;
+  .shadow-blue {
+    box-shadow: var(--shadow-blue);
   }
   
-  .card-hover:hover {
-    box-shadow: var(--shadow-vibrant);
-    transform: translateY(-8px) scale(1.02);
+  .shadow-light {
+    box-shadow: var(--shadow-light);
   }
   
-  .btn-rainbow {
-    @apply px-8 py-4 rounded-full font-bold text-lg relative overflow-hidden;
-    background: var(--gradient-rainbow);
-    color: white;
-    box-shadow: var(--shadow-vibrant);
-    transition: var(--transition-bouncy);
-  }
-  
-  .btn-rainbow:hover {
-    transform: scale(1.1) translateY(-2px);
-    box-shadow: var(--shadow-glow);
-  }
-  
-  .btn-sunset {
-    @apply px-8 py-4 rounded-full font-bold text-lg;
-    background: var(--gradient-sunset);
-    color: white;
-    box-shadow: var(--shadow-sunset);
-    transition: var(--transition-bouncy);
-  }
-  
-  .btn-sunset:hover {
-    transform: scale(1.05) translateY(-1px);
-    box-shadow: 0 12px 40px hsl(var(--magenta-pink) / 0.4);
-  }
-  
-  .text-gradient-rainbow {
-    background: var(--gradient-rainbow);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    animation: gradient-shift 2s ease-in-out infinite;
-  }
-  
-  .text-gradient-sunset {
-    background: var(--gradient-sunset);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-  
-  .text-gradient-ocean {
-    background: var(--gradient-ocean);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-  }
-  
-  .floating {
-    animation: float 3s ease-in-out infinite;
-  }
-  
-  .pulse-bright {
-    animation: pulse-bright 2s ease-in-out infinite;
-  }
-  
-  @keyframes gradient-shift {
-    0%, 100% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-  }
-  
-  @keyframes float {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-10px); }
-  }
-  
-  @keyframes pulse-bright {
-    0%, 100% { transform: scale(1); box-shadow: var(--shadow-electric); }
-    50% { transform: scale(1.05); box-shadow: var(--shadow-glow); }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
   }
 }

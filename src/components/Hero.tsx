@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Heart, ArrowDown, Sparkles, Star } from "lucide-react";
+import { Heart, ArrowDown } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const Hero = () => {
@@ -8,14 +8,6 @@ const Hero = () => {
       className="min-h-screen flex items-center justify-center relative overflow-hidden section-padding"
       data-scroll-section
     >
-      {/* Floating elements */}
-      <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <Sparkles className="absolute top-20 left-20 w-8 h-8 text-lime-yellow floating" />
-        <Star className="absolute top-40 right-32 w-6 h-6 text-magenta-pink floating" style={{animationDelay: '1s'}} />
-        <Heart className="absolute bottom-32 left-32 w-10 h-10 text-coral-red floating" style={{animationDelay: '2s'}} />
-        <Sparkles className="absolute bottom-20 right-20 w-12 h-12 text-electric-blue floating" style={{animationDelay: '0.5s'}} />
-      </div>
-      
       <div className="container-custom text-center relative z-10">
         <div 
           className="mb-12"
@@ -24,24 +16,21 @@ const Hero = () => {
           data-scroll-call="hero-icon"
         >
           <div className="relative">
-            <Heart className="w-32 h-32 mx-auto text-gradient-rainbow pulse-bright" />
-            <div className="absolute inset-0 w-32 h-32 mx-auto animate-ping">
-              <Heart className="w-32 h-32 text-magenta-pink opacity-20" />
-            </div>
+            <Heart className="w-32 h-32 mx-auto text-primary animate-pulse" />
           </div>
         </div>
         
         <h1 
-          className="hero-text mb-8"
+          className="text-6xl md:text-7xl lg:text-8xl font-black leading-tight mb-8 text-primary"
           data-scroll
           data-scroll-speed="1"
           data-scroll-call="hero-title"
         >
-          Spark
+          Creating
           <br />
-          <span className="text-gradient-sunset">Hope</span>
+          <span className="text-blue-accent">Hope</span>
           <br />
-          <span className="text-gradient-ocean">Together</span>
+          <span className="text-blue-dark">Together</span>
         </h1>
         
         <p 
@@ -50,9 +39,8 @@ const Hero = () => {
           data-scroll-speed="0.5"
           data-scroll-call="hero-subtitle"
         >
-          Transform lives with the power of community. Every smile we create, 
-          every dream we nurture, every hope we ignite - 
-          <span className="text-gradient-rainbow font-bold"> creates magic!</span>
+          Transform lives through compassion and community. Every donation makes a difference, 
+          every action creates hope, and together we build a better world.
         </p>
         
         <div 
@@ -62,13 +50,13 @@ const Hero = () => {
           data-scroll-call="hero-cta"
         >
           <Link to="/payment">
-            <Button className="btn-rainbow text-xl px-12 py-6">
-              ✨ Start Making Magic
+            <Button className="bg-primary hover:bg-blue-dark text-white text-xl px-12 py-6 rounded-full shadow-blue">
+              Start Making Impact
             </Button>
           </Link>
-          <Link to="/feedback">
-            <Button className="btn-sunset text-xl px-12 py-6">
-              💫 Share Your Story
+          <Link to="/contact">
+            <Button variant="outline" className="border-primary text-primary hover:bg-primary hover:text-white text-xl px-12 py-6 rounded-full">
+              Learn More
             </Button>
           </Link>
         </div>
@@ -80,16 +68,13 @@ const Hero = () => {
         data-scroll-speed="1"
       >
         <div className="animate-bounce">
-          <ArrowDown className="w-8 h-8 text-gradient-rainbow" />
+          <ArrowDown className="w-8 h-8 text-primary" />
         </div>
       </div>
       
       {/* Background gradient overlay */}
       <div 
-        className="absolute inset-0 opacity-5"
-        style={{
-          background: 'var(--gradient-rainbow)',
-        }}
+        className="absolute inset-0 opacity-5 bg-gradient-to-br from-blue-light to-background"
         data-scroll
         data-scroll-speed="-2"
       />

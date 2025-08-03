@@ -9,22 +9,22 @@ const Header = () => {
 
   const navItems = [
     { name: "Home", path: "/" },
-    { name: "Feedback", path: "/feedback" },
     { name: "Donate", path: "/payment" },
+    { name: "Contact Us", path: "/contact" },
   ];
 
   const isActive = (path: string) => location.pathname === path;
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-lg border-b border-electric-blue/20">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-lg border-b border-primary/20">
       <div className="container-custom">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 hover:scale-105 transition-transform">
-            <div className="w-10 h-10 rounded-full bg-gradient-to-br from-magenta-pink to-electric-blue flex items-center justify-center">
+            <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center">
               <Heart className="w-6 h-6 text-white" />
             </div>
-            <span className="text-xl font-bold text-gradient-rainbow">BrightHope</span>
+            <span className="text-xl font-bold text-primary">HopeForAll</span>
           </Link>
 
           {/* Desktop Navigation */}
@@ -33,9 +33,9 @@ const Header = () => {
               <Link
                 key={item.name}
                 to={item.path}
-                className={`font-medium transition-all duration-300 hover:text-magenta-pink ${
+                className={`font-medium transition-all duration-300 hover:text-primary ${
                   isActive(item.path) 
-                    ? "text-gradient-sunset" 
+                    ? "text-primary" 
                     : "text-muted-foreground"
                 }`}
               >
@@ -46,7 +46,7 @@ const Header = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
-            <Button className="btn-rainbow">
+            <Button className="bg-primary hover:bg-blue-dark text-white px-6 py-2">
               Get Involved
             </Button>
           </div>
@@ -64,7 +64,7 @@ const Header = () => {
 
         {/* Mobile Menu */}
         {isMobileMenuOpen && (
-          <div className="md:hidden py-4 border-t border-electric-blue/20">
+          <div className="md:hidden py-4 border-t border-primary/20">
             <nav className="flex flex-col gap-4">
               {navItems.map((item) => (
                 <Link
@@ -72,15 +72,15 @@ const Header = () => {
                   to={item.path}
                   className={`font-medium transition-colors ${
                     isActive(item.path) 
-                      ? "text-gradient-sunset" 
-                      : "text-muted-foreground hover:text-magenta-pink"
+                      ? "text-primary" 
+                      : "text-muted-foreground hover:text-primary"
                   }`}
                   onClick={() => setIsMobileMenuOpen(false)}
                 >
                   {item.name}
                 </Link>
               ))}
-              <Button className="btn-rainbow w-fit mt-2">
+              <Button className="bg-primary hover:bg-blue-dark text-white w-fit mt-2">
                 Get Involved
               </Button>
             </nav>
