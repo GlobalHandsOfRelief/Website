@@ -1,73 +1,66 @@
-# Welcome to your Lovable project
+# Global Hands of Relief
 
-## Project info
+A web application built with Vite, React, TypeScript, Tailwind CSS, and shadcn-ui.
 
-**URL**: https://lovable.dev/projects/1d3d7c88-5614-4f0a-abac-518ff70faa69
 
-## How can I edit this code?
+## Dependencies
 
-There are several ways of editing your application.
+Before starting, ensure you have the following installed:
 
-**Use Lovable**
+- [Node.js](https://nodejs.org/) (v18 or above recommended)
+- [npm](https://www.npmjs.com/) (comes with Node.js)
+- [Git](https://git-scm.com/)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/1d3d7c88-5614-4f0a-abac-518ff70faa69) and start prompting.
+Project dependencies (handled via `npm install`):
 
-Changes made via Lovable will be committed automatically to this repo.
+- [Vite](https://vitejs.dev/) - Fast frontend build tool
+- [React](https://react.dev/) - UI library
+- [TypeScript](https://www.typescriptlang.org/) - Typed JavaScript
+- [Tailwind CSS](https://tailwindcss.com/) - Utility-first CSS framework
+- [shadcn-ui](https://ui.shadcn.com/) - UI components
+- [PostCSS](https://postcss.org/) - CSS processing
+- [eslint](https://eslint.org/) - Linting
+- [bun](https://bun.sh/) (optional, if using Bun for package management)
 
-**Use your preferred IDE**
+## Getting Started
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+1. **Clone the repository:**
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+   ```sh
+   git clone <YOUR_GIT_URL>
+   cd global-hands-of-relief
+   ```
 
-Follow these steps:
+2. **Install dependencies:**
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+   ```sh
+   npm install
+   ```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+3. **Start the development server:**
 
-# Step 3: Install the necessary dependencies.
-npm i
+   ```sh
+   npm run dev
+   ```
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
+4. **Open in browser:**
+   Visit [http://localhost:5173](http://localhost:5173) (or the port shown in your terminal).
 
-**Edit a file directly in GitHub**
+## Project Structure
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+- `src/` - Source code
+- `public/` - Static assets
+- `components/` - Reusable React components
+- `hooks/` - Custom React hooks
+- `lib/` - Utility libraries
+- `pages/` - Application pages
 
-**Use GitHub Codespaces**
+## Scripts
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run lint` - Run ESLint
 
-## What technologies are used for this project?
+## License
 
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/1d3d7c88-5614-4f0a-abac-518ff70faa69) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+MIT

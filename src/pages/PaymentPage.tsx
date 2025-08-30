@@ -144,13 +144,13 @@ const PaymentPage = () => {
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                     <div>
                       <Label htmlFor="name" className="text-lg font-semibold text-sunset-orange">
-                        Your Beautiful Name
+                        Your Name
                       </Label>
                       <Input
                         id="name"
                         value={paymentData.name}
                         onChange={(e) => setPaymentData({...paymentData, name: e.target.value})}
-                        placeholder="Your name ✨"
+                        placeholder="Your name "
                         className="mt-2 h-12 text-lg border-electric-blue/30 focus:border-sunset-orange"
                         required
                       />

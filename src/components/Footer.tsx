@@ -30,7 +30,7 @@ const Footer = () => {
           <div className="lg:col-span-2">
             <div className="flex items-center gap-3 mb-6">
               <Heart className="w-8 h-8 text-action" />
-              <h3 className="text-2xl font-bold">Hope Foundation</h3>
+              <h3 className="text-2xl font-bold">GHR Foundation</h3>
             </div>
             <p className="text-background/80 mb-6 leading-relaxed">
               Dedicated to creating lasting change in communities worldwide through 
@@ -75,17 +75,17 @@ const Footer = () => {
               <div className="flex items-start gap-3">
                 <MapPin className="w-5 h-5 text-action mt-0.5 flex-shrink-0" />
                 <span className="text-background/80">
-                  123 Hope Street<br />
+                  123 Street<br />
                   New York, NY 10001
                 </span>
               </div>
               <div className="flex items-center gap-3">
                 <Phone className="w-5 h-5 text-action flex-shrink-0" />
-                <span className="text-background/80">+1 (555) 123-HOPE</span>
+                <span className="text-background/80">+1 (555) 123-</span>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-action flex-shrink-0" />
-                <span className="text-background/80">info@hopefoundation.org</span>
+                <span className="text-background/80">info@email.org</span>
               </div>
             </div>
           </div>

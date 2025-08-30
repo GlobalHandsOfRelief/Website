@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Heart, Facebook, Twitter, Instagram, Linkedin, Mail, Phone, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
-
+import logo from "/src/assests/logo.png"
 const SocialFooter = () => {
   const socialLinks = [
     { icon: Facebook, href: "#", label: "Facebook" },
@@ -19,9 +19,13 @@ const SocialFooter = () => {
           <div className="md:col-span-2">
             <div className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center">
-                <Heart className="w-6 h-6 text-white" />
+                 <img
+           src="/src/assests/logo.png" 
+           alt="Logo"
+          className="w-10 h-10 object-contain"
+  />
               </div>
-              <span className="text-2xl font-bold text-white">HopeForAll</span>
+              <span className="text-2xl font-bold text-white">GHR</span>
             </div>
             <p className="text-white/80 text-lg leading-relaxed mb-6 max-w-md">
               Creating lasting positive change through compassion, community action, and sustainable programs 

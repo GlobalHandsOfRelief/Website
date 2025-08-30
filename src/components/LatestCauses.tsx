@@ -12,7 +12,7 @@ const LatestCauses = () => {
       raised: 45000,
       goal: 75000,
       supporters: 320,
-      image: "/placeholder.svg"
+      image: "/latestcausespic.png" // Use the imported image
     },
     {
       id: 2,
@@ -21,7 +21,7 @@ const LatestCauses = () => {
       raised: 28000,
       goal: 50000,
       supporters: 185,
-      image: "/placeholder.svg"
+      image: "/latestcausespic2.png" // Use the imported image
     },
     {
       id: 3,
@@ -30,7 +30,7 @@ const LatestCauses = () => {
       raised: 15000,
       goal: 30000,
       supporters: 95,
-      image: "/placeholder.svg"
+      image: "/latestcausespic3.png" // Use the imported image
     }
   ];
 
@@ -50,24 +50,34 @@ const LatestCauses = () => {
           {causes.map((cause, index) => {
             const progressPercentage = (cause.raised / cause.goal) * 100;
             
-            return (
-              <Card 
-                key={cause.id} 
-                className="bg-white border-primary/20 overflow-hidden hover:shadow-blue transition-all duration-500 hover:-translate-y-2"
-                data-scroll 
-                data-scroll-speed={0.3 + index * 0.1}
-              >
-                <div className="h-48 bg-gradient-to-br from-blue-light to-primary/20"></div>
-                
-                <CardHeader>
-                  <CardTitle className="text-xl font-bold text-primary">
-                    {cause.title}
-                  </CardTitle>
-                  <CardDescription className="text-muted-foreground">
-                    {cause.description}
-                  </CardDescription>
-                </CardHeader>
-                
+     // ...inside your `causes.map` function...
+
+return (
+  <Card 
+    key={cause.id} 
+    className="bg-white border-primary/20 overflow-hidden hover:shadow-blue transition-all duration-500 hover:-translate-y-2"
+    data-scroll 
+    data-scroll-speed={0.3 + index * 0.1}
+  >
+    {/* **Replace this div:** */}
+    {/* <div className="h-48 bg-gradient-to-br from-blue-light to-primary/20"></div> */}
+
+    {/* **With this <img> tag:** */}
+    <img 
+      src={cause.image} 
+      alt={cause.title} 
+      className="w-full h-48 object-cover" 
+    />
+    
+    <CardHeader>
+      <CardTitle className="text-xl font-bold text-primary">
+        {cause.title}
+      </CardTitle>
+      <CardDescription className="text-muted-foreground">
+        {cause.description}
+      </CardDescription>
+    </CardHeader>
+    
                 <CardContent>
                   <div className="space-y-4">
                     <Progress value={progressPercentage} className="h-3" />
