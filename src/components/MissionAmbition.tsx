@@ -39,12 +39,10 @@ const MissionAmbition = () => {
                 <div className="w-16 h-16 rounded-full bg-white/20 flex items-center justify-center">
                   <Compass className="w-8 h-8 text-white" />
                 </div>
-                <h3 className="text-3xl font-bold text-white">Our Ambition</h3>
+                <h3 className="text-3xl font-bold text-white">Our Goal</h3>
               </div>
               <p className="text-xl text-white/90 leading-relaxed">
-                To become a global catalyst for hope, reaching millions of lives and inspiring 
-                a movement of compassion that transcends borders. We envision a world where 
-                no one is left behind and every community has the resources to thrive.
+               Global Hands of Relief is a dedicated non-profit organization committed to rebuilding communities, inspiring kindness, and fostering a sense of social responsibility. We believe that every community, deserves the support needed to rebuild and thrive.
               </p>
             </CardContent>
           </Card>

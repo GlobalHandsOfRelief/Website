@@ -10,6 +10,7 @@ const Header = () => {
 
   const navItems = [
     { name: "Home", path: "/" },
+    { name: "About Us", path: "/about" },
     { name: "Donate", path: "/payment" },
     { name: "Contact Us", path: "/contact" },
   ];
@@ -23,16 +24,16 @@ const Header = () => {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-3 hover:scale-105 transition-transform">
            <img
-           src="/src/assests/logo.png" 
+           src="/logo.png" 
            alt="Logo"
           className="w-10 h-10 object-contain"
   />
-            <span className="text-xl font-bold text-primary">GHR</span>
+            <span className="text-xl font-bold text-primary">Global Hands Of Relief</span>
           </Link>
 
           {/* Desktop Navigation */}
           <nav className="hidden md:flex items-center gap-8">
-            {navItems.map((item) => (
+            {navItems.map((item) => ( 
               <Link
                 key={item.name}
                 to={item.path}
@@ -49,9 +50,11 @@ const Header = () => {
 
           {/* CTA Button */}
           <div className="hidden md:block">
+            <Link to="/payment">
             <Button className="bg-primary hover:bg-blue-dark text-white px-6 py-2">
               Get Involved
             </Button>
+            </Link>
           </div>
 
           {/* Mobile Menu Button */}

@@ -20,12 +20,12 @@ const SocialFooter = () => {
             <div className="flex items-center gap-3 mb-6">
               <div className="w-12 h-12 rounded-full bg-white/20 flex items-center justify-center">
                  <img
-           src="/src/assests/logo.png" 
+           src="/logo.png" 
            alt="Logo"
           className="w-10 h-10 object-contain"
   />
               </div>
-              <span className="text-2xl font-bold text-white">GHR</span>
+              <span className="text-2xl font-bold text-white">Global Hands Of Relief</span>
             </div>
             <p className="text-white/80 text-lg leading-relaxed mb-6 max-w-md">
               Creating lasting positive change through compassion, community action, and sustainable programs 
@@ -84,15 +84,15 @@ const SocialFooter = () => {
             <ul className="space-y-3">
               <li className="flex items-center gap-3 text-white/80">
                 <Phone className="w-5 h-5" />
-                <span>+1 (555) 123-4567</span>
+                <span>+(212) 920- 7587</span>
               </li>
               <li className="flex items-center gap-3 text-white/80">
                 <Mail className="w-5 h-5" />
-                <span>info@hopeforall.org</span>
+                <span>anthony@globalhandsofrelief.org</span>
               </li>
               <li className="flex items-center gap-3 text-white/80">
                 <MapPin className="w-5 h-5" />
-                <span>123 Hope Street, City, State 12345</span>
+                <span>123 Street, City, State 12345</span>
               </li>
             </ul>
           </div>
@@ -102,7 +102,7 @@ const SocialFooter = () => {
         {/* Bottom Bar */}
         <div className="border-t border-white/20 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-white/60 text-center md:text-left">
-            © 2024 HopeForAll. All rights reserved. Making the world a better place, one act of kindness at a time.
+            © 2024 Global Hands of Relief. All rights reserved. Making the world a better place, one act of kindness at a time.
           </p>
           <div className="flex gap-6 text-sm">
             <a href="#" className="text-white/60 hover:text-white transition-colors">

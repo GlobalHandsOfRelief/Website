@@ -30,26 +30,17 @@ const ContactPage = () => {
     {
       icon: Phone,
       title: "Phone",
-      details: ["+1 (555) 123-4567", "+1 (555) 123-4568"],
-      description: "Available Monday-Friday, 9 AM - 6 PM EST"
+      details: ["+(212) 920- 7587"]
     },
     {
       icon: Mail,
       title: "Email",
-      details: ["info@hopeforall.org", "support@hopeforall.org"],
-      description: "We respond within 24 hours"
+      details: ["anthony@globalhandsofrelief.org"]
     },
     {
       icon: MapPin,
       title: "Address",
-      details: ["123 Hope Street", "City, State 12345"],
-      description: "Visit us during business hours"
-    },
-    {
-      icon: Clock,
-      title: "Office Hours",
-      details: ["Monday - Friday: 9:00 AM - 6:00 PM", "Saturday: 10:00 AM - 4:00 PM"],
-      description: "Closed on Sundays and holidays"
+      details: ["123 Street", "City, State 12345"]
     }
   ];
 
@@ -183,7 +174,6 @@ const ContactPage = () => {
                             </p>
                           ))}
                           <p className="text-muted-foreground mt-2">
-                            {info.description}
                           </p>
                         </div>
                       </div>
@@ -196,33 +186,39 @@ const ContactPage = () => {
         </div>
       </section>
 
-      {/* Map Section Placeholder */}
-      <section className="section-padding bg-blue-light/20">
-        <div className="container-custom">
-          <div className="text-center mb-12">
-            <h3 className="text-3xl font-bold text-primary mb-4">
-              Find Us
-            </h3>
-            <p className="text-lg text-muted-foreground">
-              Visit our office during business hours or reach out digitally anytime.
-            </p>
-          </div>
-          
-          <div className="bg-white rounded-lg p-8 text-center border border-primary/20">
-            <div className="w-full h-64 bg-gradient-to-br from-blue-light to-primary/20 rounded-lg flex items-center justify-center">
-              <div className="text-center">
-                <MapPin className="w-16 h-16 text-primary mx-auto mb-4" />
-                <h4 className="text-2xl font-bold text-primary mb-2">
-                  Interactive Map
-                </h4>
-                <p className="text-muted-foreground">
-                  123 Hope Street, City, State 12345
-                </p>
-              </div>
-            </div>
-          </div>
+<section className="section-padding bg-blue-light/20">
+  <div className="container-custom">
+    <div className="text-center mb-12">
+      <h3 className="text-3xl font-bold text-primary mb-4">
+        Find Us
+      </h3>
+      <p className="text-lg text-muted-foreground">
+        Visit our office during business hours or reach out digitally anytime.
+      </p>
+    </div>
+
+    <div className="bg-white rounded-lg p-8 text-center border border-primary/20">
+      {/* Wrap this in a clickable link */}
+      <a
+        href="https://www.google.com/maps/place/Prasads+Multiplex/@17.4129805,78.4631181,17z/data=!3m2!4b1!5s0x3bcb975ae4c2970d:0x2ee084f3e34a5e15!4m6!3m5!1s0x3bcb975afb4afadd:0xf89ea8407df6c84!8m2!3d17.4129805!4d78.465693!16s%2Fg%2F11bwpm1dpl?entry=ttu&g_ep=EgoyMDI1MTAxMi4wIKXMDSoASAFQAw%3D%3D"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block w-full h-64 bg-gradient-to-br from-blue-light to-primary/20 rounded-lg flex items-center justify-center hover:shadow-lg transition-all duration-300"
+      >
+        <div className="text-center">
+          <MapPin className="w-16 h-16 text-primary mx-auto mb-4" />
+          <h4 className="text-2xl font-bold text-primary mb-2">
+            Interactive Map
+          </h4>
+          <p className="text-muted-foreground hover:text-primary transition-colors duration-200">
+            123 Street, City, State 12345
+          </p>
         </div>
-      </section>
+      </a>
+    </div>
+  </div>
+</section>
+
     </div>
   );
 };

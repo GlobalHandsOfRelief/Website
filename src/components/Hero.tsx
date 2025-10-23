@@ -26,11 +26,11 @@ const Hero = () => {
           data-scroll-speed="1"
           data-scroll-call="hero-title"
         >
-          Small changes
+          Small Changes
           <br />
           <span className="text-blue-accent">Make</span>
           <br />
-          <span className="text-blue-dark">Big impact</span>
+          <span className="text-blue-dark">Big Impact</span>
         </h1>
         
         <p 
